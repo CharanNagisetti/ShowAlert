@@ -1,0 +1,17 @@
+{
+  "name": "bookmyshow-seat-monitor",
+  "version": "1.0.0",
+  "description": "Personal BookMyShow seat availability monitor with Telegram alerts.",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "playwright": "^1.49.1",
+    "telegraf": "^4.16.3"
+  }
+}
